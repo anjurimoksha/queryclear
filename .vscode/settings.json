@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": ["src/main/java"],
+  "java.compile.settings.enableAnnotationProcessing": true,
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.jdt.ls.vmargs": "-javaagent:C:\\Users\\User\\.m2\\repository\\org\\projectlombok\\lombok\\1.18.32\\lombok-1.18.32.jar",
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
